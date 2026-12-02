@@ -1,1 +1,6 @@
 /TUTORIAL.pdf
+node_modules/
+android/
+www/
+assets/
+dist-android/

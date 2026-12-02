@@ -1,0 +1,17 @@
+{
+    "version":  "1.0.0",
+    "name":  "dfwvoid",
+    "description":  "Client-side multimedia studio",
+    "scripts":  {
+                    "cap:sync":  "node scripts/sync-www.js \u0026\u0026 npx cap sync android",
+                    "sync:www":  "node scripts/sync-www.js"
+                },
+    "devDependencies":  {
+                            "@capacitor/core":  "^6.1.2",
+                            "@capacitor/cli":  "^6.1.2",
+                            "@capacitor/android":  "^6.1.2",
+                            "@capacitor/assets":  "^3.0.5",
+                            "sharp":  "^0.33.5"
+                        },
+    "private":  true
+}
