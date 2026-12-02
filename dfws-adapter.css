@@ -1,0 +1,130 @@
+/* ==========================================================================
+   dfws-adapter.css — DFWS-Core Integration Layer for VOID (File Manipulator)
+   ========================================================================== */
+
+:root[data-dfws-app="void"] {
+  --dfws-z-backdrop: 890;
+  --dfws-z-modal: 900;
+  --dfws-z-switcher: 950;
+  --dfws-z-toast: 1000;
+
+  --bg-app: var(--dfws-bg);
+  --bg-panel: var(--dfws-surface);
+  --bg-input: var(--dfws-surface-2);
+
+  --text-main: var(--dfws-text);
+  --text-muted: var(--dfws-text-secondary);
+
+  --accent-primary: var(--dfws-accent);
+  --accent-hover: color-mix(in srgb, var(--dfws-accent) 85%, #ffffff);
+  --accent-secondary: var(--dfws-success);
+
+  --border-light: var(--dfws-border);
+  --border-focus: var(--dfws-border-strong);
+  --border-dim: var(--dfws-border);
+
+  --font-ui: var(--dfws-font-main);
+  --font-mono: var(--dfws-font-mono);
+}
+
+:root[data-dfws-app="void"] body {
+  background-color: var(--dfws-bg);
+  color: var(--dfws-text);
+  font-family: var(--dfws-font-main);
+  padding-top: var(--dfws-safe-top);
+  padding-bottom: var(--dfws-safe-bottom);
+}
+
+:root[data-dfws-app="void"] .header-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.void-dfws-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  border-radius: var(--dfws-radius-sm);
+  background: var(--dfws-surface-2);
+  border: 1px solid var(--dfws-border);
+  color: var(--dfws-text-secondary);
+  font-family: var(--dfws-font-mono);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition:
+    color var(--dfws-duration-fast) var(--dfws-ease),
+    background-color var(--dfws-duration-fast) var(--dfws-ease),
+    border-color var(--dfws-duration-fast) var(--dfws-ease);
+}
+
+.void-dfws-btn:hover {
+  color: var(--dfws-text);
+  background: var(--dfws-surface-hover);
+  border-color: var(--dfws-accent);
+}
+
+/* Liquid Glass */
+:root[data-dfws-app="void"][data-dfws-style="liquid-glass"] .app-header,
+:root[data-dfws-app="void"][data-dfws-style="liquid-glass"] .panel,
+:root[data-dfws-app="void"][data-dfws-style="liquid-glass"] .module-group {
+  background: var(--dfws-lg-surface, var(--dfws-surface));
+  border-color: var(--dfws-lg-border, var(--dfws-border));
+}
+
+:root[data-dfws-app="void"][data-dfws-style="liquid-glass"] .app-header {
+  backdrop-filter: var(--dfws-lg-blur, blur(20px) saturate(180%));
+  -webkit-backdrop-filter: var(--dfws-lg-blur, blur(20px) saturate(180%));
+}
+
+/* Nothing OS */
+:root[data-dfws-app="void"][data-dfws-style="nothing"] body,
+:root[data-dfws-app="void"][data-dfws-style="nothing"] .app-header,
+:root[data-dfws-app="void"][data-dfws-style="nothing"] .app-footer {
+  background: #000000 !important;
+  border-color: #262626 !important;
+}
+
+:root[data-dfws-app="void"][data-dfws-style="nothing"][data-dfws-scheme="light"] body,
+:root[data-dfws-app="void"][data-dfws-style="nothing"][data-dfws-scheme="light"] .app-header,
+:root[data-dfws-app="void"][data-dfws-style="nothing"][data-dfws-scheme="light"] .app-footer {
+  background: #ffffff !important;
+  border-color: #d4d4d4 !important;
+}
+
+:root[data-dfws-app="void"][data-dfws-style="nothing"] .panel,
+:root[data-dfws-app="void"][data-dfws-style="nothing"] .module-group {
+  background: #121212 !important;
+  border: 1px solid #262626 !important;
+  box-shadow: none !important;
+}
+
+:root[data-dfws-app="void"][data-dfws-style="nothing"][data-dfws-scheme="light"] .panel,
+:root[data-dfws-app="void"][data-dfws-style="nothing"][data-dfws-scheme="light"] .module-group {
+  background: #f5f5f5 !important;
+  border-color: #d4d4d4 !important;
+}
+
+:root[data-dfws-app="void"][data-dfws-style="nothing"] .logo h1,
+:root[data-dfws-app="void"][data-dfws-style="nothing"] .panel-header h2 {
+  font-family: var(--dfws-font-display) !important;
+}
+
+/* Flat */
+:root[data-dfws-app="void"][data-dfws-style="flat"] .app-header,
+:root[data-dfws-app="void"][data-dfws-style="flat"] .panel,
+:root[data-dfws-app="void"][data-dfws-style="flat"] .module-group {
+  background: var(--dfws-surface) !important;
+  border-color: var(--dfws-border) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Neon */
+:root[data-dfws-app="void"][data-dfws-style="neon"] .app-header,
+:root[data-dfws-app="void"][data-dfws-style="neon"] .panel,
+:root[data-dfws-app="void"][data-dfws-style="neon"] .module-group {
+  border-color: color-mix(in srgb, var(--dfws-accent) 45%, transparent);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--dfws-accent) 18%, transparent);
+}

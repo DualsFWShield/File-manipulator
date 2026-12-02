@@ -1,11 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html
+    lang="en"
+    data-dfws-app="void"
+    data-dfws-default-style="neon"
+    data-dfws-default-preset="cyberpunk"
+>
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>VOID | Multimedia Manipulator</title>
+    <script>(function(){try{var r=document.documentElement,id=r.getAttribute('data-dfws-app')||'void',s=JSON.parse(localStorage.getItem('dfws_theme_v1_'+id)||localStorage.getItem('dfws_theme_v1_shared')||'{}');r.setAttribute('data-dfws-style',s.style||r.getAttribute('data-dfws-default-style')||'neon');r.setAttribute('data-dfws-preset',s.preset||r.getAttribute('data-dfws-default-preset')||'cyberpunk');if(s.preset==='light')r.setAttribute('data-dfws-scheme','light');}catch(_){}})();</script>
+    <link rel="stylesheet" href="https://ui.dualsfwshield.be/DFWS-Core/css/dfws-core.css" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dfws-adapter.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap"
@@ -25,6 +33,8 @@
                 <a href="corruption.html" class="btn btn-secondary"
                     style="margin-right:10px; text-decoration:none; display:inline-block; line-height:20px;">CORRUPTION_TOOLS</a>
                 <button id="export-btn" class="btn btn-primary" disabled>EXPORT_RESULT</button>
+                <button type="button" id="btn-void-appearance" class="void-dfws-btn" title="Apparence &amp; Thème DFWS" aria-label="Apparence &amp; Thème DFWS">🎨</button>
+                <button type="button" id="btn-void-switcher" class="void-dfws-btn" title="Suite DFWApps" aria-label="Ouvrir le sélecteur d'applications DFWApps">⊞</button>
             </div>
         </header>
 
@@ -81,6 +91,7 @@
 
     <!-- Scripts -->
     <script type="module" src="js/main.js"></script>
+    <script type="module" src="dfws-bridge.js"></script>
 </body>
 
 </html>
