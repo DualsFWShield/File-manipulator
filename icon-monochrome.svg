@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <mask id="dfws-mono-cut-dfwvoid">
+      <rect width="1024" height="1024" fill="black" />
+      <g fill="white">
+        <rect x="272" y="346" width="380" height="380" rx="64" />
+      </g>
+      <g fill="black" stroke="black" stroke-width="28" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M 412,298 H 696 A 56,56 0 0,1 752,354 V 448 H 508 L 548,512 H 752 V 622 A 56,56 0 0,1 696,678 H 412 A 56,56 0 0,1 356,622 V 354 A 56,56 0 0,1 412,298 Z" />
+      </g>
+    </mask>
+  </defs>
+  <g fill="#FFFFFF" mask="url(#dfws-mono-cut-dfwvoid)">
+    <rect width="1024" height="1024" />
+  </g>
+  <g fill="#FFFFFF">
+    <path d="M 412,298 H 696 A 56,56 0 0,1 752,354 V 448 H 508 L 548,512 H 752 V 622 A 56,56 0 0,1 696,678 H 412 A 56,56 0 0,1 356,622 V 354 A 56,56 0 0,1 412,298 Z" />
+  </g>
+</svg>
